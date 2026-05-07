@@ -1,0 +1,151 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: linear-gradient(to right, #3a7bd5, #00d2ff);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.container {
+  background: white;
+  width: 100%;
+  max-width: 450px;
+  padding: 25px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0px 6px 20px rgba(0,0,0,0.2);
+}
+
+h1 {
+  margin-bottom: 8px;
+}
+
+.subtitle {
+  margin-bottom: 20px;
+  color: #444;
+  font-size: 14px;
+}
+
+.search-box {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.search-box input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #aaa;
+  font-size: 15px;
+}
+
+.search-box button {
+  padding: 10px 15px;
+  border: none;
+  background: #0078ff;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.search-box button:hover {
+  background: #005fd1;
+}
+
+.geo-btn {
+  background: #00b894;
+  border: none;
+  color: white;
+  padding: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  width: 100%;
+  font-weight: bold;
+}
+
+.geo-btn:hover {
+  background: #019270;
+}
+
+.loading {
+  margin-top: 15px;
+  font-size: 16px;
+  font-weight: bold;
+  color: #333;
+}
+
+.error {
+  margin-top: 15px;
+  padding: 10px;
+  background: #ffcccc;
+  color: darkred;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+.weather-card {
+  margin-top: 20px;
+  padding: 18px;
+  background: #f4f9ff;
+  border-radius: 10px;
+}
+
+.main-weather {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  margin: 15px 0;
+}
+
+.main-weather img {
+  width: 80px;
+  height: 80px;
+}
+
+.temp {
+  font-size: 32px;
+  font-weight: bold;
+  color: #0078ff;
+}
+
+.details {
+  text-align: left;
+  margin-top: 15px;
+}
+
+.details p {
+  margin: 8px 0;
+  font-size: 15px;
+}
+
+footer {
+  margin-top: 20px;
+  font-size: 12px;
+  color: #666;
+}
+
+.hidden {
+  display: none;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .search-box {
+    flex-direction: column;
+  }
+
+  .search-box button {
+    width: 100%;
+  }
+}
